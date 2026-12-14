@@ -1,0 +1,5 @@
+Assembly leanchecker exit=0 seconds=178
+B04 leanchecker exit=0 seconds=1224
+B06 leanchecker exit=0 seconds=1395
+B10 leanchecker exit=0 seconds=1412
+B02 leanchecker exit=0 seconds=1450

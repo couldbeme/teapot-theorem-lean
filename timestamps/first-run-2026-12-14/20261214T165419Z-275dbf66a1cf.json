@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-12-14T16:54:19.498130+00:00",
+  "root": "(private working folder; path removed)",
+  "git_head": "",
+  "file_count": 92,
+  "manifest_sha256": "275dbf66a1cfe596d3c71a98c93aaa29f22491db16c1523a63b715a9a223c9d2",
+  "manifest_file": "20261214T165419Z-275dbf66a1cf.manifest",
+  "anchors": [
+    {
+      "kind": "rfc3161",
+      "tsa": "http://timestamp.digicert.com",
+      "file": "20261214T165419Z-275dbf66a1cf.tsr",
+      "asserted_time": "Dec 14 16:54:20 2026 GMT"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+B04 exit=0 seconds=1168 maxRSS_MB=6543
+B06 exit=0 seconds=1262 maxRSS_MB=6603
+B02 exit=0 seconds=1448 maxRSS_MB=6802
+B07 exit=0 seconds=1613 maxRSS_MB=6961
+B10 exit=0 seconds=1666 maxRSS_MB=6895
+B09 exit=0 seconds=3150 maxRSS_MB=8375
+B08 exit=0 seconds=3326 maxRSS_MB=8521
+B11 exit=0 seconds=3851 maxRSS_MB=8149
+B01 exit=0 seconds=4054 maxRSS_MB=9095
+B05 exit=0 seconds=5065 maxRSS_MB=9245
+B03 exit=0 seconds=5125 maxRSS_MB=9157
+ALL-DONE
+assembly exit=0 seconds=24 maxRSS_MB=5962

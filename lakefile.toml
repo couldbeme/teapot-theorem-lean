@@ -1,0 +1,24 @@
+name = "TeapotUpper"
+version = "0.1.0"
+defaultTargets = ["KC"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "RouchePort"
+
+[[lean_lib]]
+name = "TeapotBridge"
+roots = ["TeapotBridge.UpperCore", "TeapotBridge.Bridge", "TeapotBridge.ArcCheck", "TeapotBridge.Winding", "TeapotBridge.Count", "TeapotBridge.Composed", "TeapotBridge.Walk", "TeapotBridge.Segment", "TeapotBridge.Upper", "TeapotBridge.UpperCert"]
+
+[[lean_lib]]
+name = "KC"
+roots = ["KC.Assembly"]

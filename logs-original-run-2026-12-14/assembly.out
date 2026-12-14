@@ -1,0 +1,10 @@
+KC/Assembly.lean:34:65: warning: This simp argument is unused:
+  Bool.true_and
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [walk, hl, he, hlen, hk, decide_true, Bool.and_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'TeapotUpper.checkCert_certRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TeapotBridge.teapot_upper_inf_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TeapotBridge.teapot_upper_per_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]

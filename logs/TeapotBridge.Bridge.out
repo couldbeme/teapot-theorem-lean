@@ -1,0 +1,6 @@
+'TeapotBridge.analyticOnNhd_powSum_closedBall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TeapotBridge.bridge_abstract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TeapotBridge.cylinder_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TeapotBridge.leaf_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TeapotBridge.periodic_in_cylinder_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TeapotBridge.tailConst_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

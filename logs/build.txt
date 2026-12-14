@@ -1,0 +1,26 @@
+RouchePort.AnalyticDiskZeroCount exit=0 seconds=8
+RouchePort.AnalyticRouche exit=0 seconds=5
+RouchePort exit=0 seconds=6
+TeapotBridge.UpperCore exit=0 seconds=7
+TeapotBridge.Bridge exit=0 seconds=7
+TeapotBridge.ArcCheck exit=0 seconds=9
+TeapotBridge.Winding exit=0 seconds=8
+TeapotBridge.Count exit=0 seconds=10
+TeapotBridge.Composed exit=0 seconds=5
+TeapotBridge.Walk exit=0 seconds=7
+TeapotBridge.Segment exit=0 seconds=9
+TeapotBridge.Upper exit=0 seconds=18
+TeapotBridge.UpperCert exit=0 seconds=11
+KC.B04 exit=0 seconds=1269
+KC.B06 exit=0 seconds=1591
+KC.B07 exit=0 seconds=1772
+KC.B02 exit=0 seconds=1810
+KC.B10 exit=0 seconds=1947
+KC.B09 exit=0 seconds=3591
+KC.B08 exit=0 seconds=3786
+KC.B11 exit=0 seconds=4395
+KC.B01 exit=0 seconds=4611
+KC.B05 exit=0 seconds=5685
+KC.B03 exit=0 seconds=5815
+KC.Assembly exit=0 seconds=27
+BUILD-DONE
