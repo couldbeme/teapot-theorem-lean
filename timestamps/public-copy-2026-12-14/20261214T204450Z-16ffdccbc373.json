@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-12-14T20:44:50.071704+00:00",
+  "root": "(this repository, first commit)",
+  "git_head": "7fa274bb36594657c2844be1b6c18b3be6c91d77",
+  "file_count": 135,
+  "manifest_sha256": "16ffdccbc373fec6d8fdba24c48d09bf055d3339222a3b15a8ce71b2ea83777e",
+  "manifest_file": "20261214T204450Z-16ffdccbc373.manifest",
+  "anchors": [
+    {
+      "kind": "rfc3161",
+      "tsa": "http://timestamp.digicert.com",
+      "file": "20261214T204450Z-16ffdccbc373.tsr",
+      "asserted_time": "Dec 14 20:44:50 2026 GMT"
+    }
+  ]
+}

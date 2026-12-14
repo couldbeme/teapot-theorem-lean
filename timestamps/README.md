@@ -13,7 +13,7 @@ For each stamp there are three files:
 |---|---|---|
 | `first-run-2026-12-14/` | 14 Dec 2026, 16:54:20 | The working folder of the first kernel run: the `KC/*.lean` files published here, byte for byte, with their generator scripts and logs. |
 | `independent-review-2026-12-14/` | 14 Dec 2026, 18:09:22 | The independent review's report, scripts and outputs. Those files are not in this repository. |
-| `public-copy-2026-12-14/` | see its `.json` | This repository as first published. |
+| `public-copy-2026-12-14/` | see its `.json` | This repository as first published, plus the compiled object files of the rebuild (not published). |
 
 ## Check a stamp yourself
 
